@@ -1068,31 +1068,31 @@
         "pattern": "Net-(U7C-DQ0)"
       },
       {
-        "netclass": "Default",
+        "netclass": "DRAM6_DQ",
         "pattern": "Net-(U7C-DQ1)"
       },
       {
-        "netclass": "Default",
+        "netclass": "DRAM6_DQ",
         "pattern": "Net-(U7C-DQ2)"
       },
       {
-        "netclass": "Default",
+        "netclass": "DRAM6_DQ",
         "pattern": "Net-(U7C-DQ3)"
       },
       {
-        "netclass": "Default",
+        "netclass": "DRAM6_DQ",
         "pattern": "Net-(U7C-DQ4)"
       },
       {
-        "netclass": "Default",
+        "netclass": "DRAM6_DQ",
         "pattern": "Net-(U7C-DQ5)"
       },
       {
-        "netclass": "Default",
+        "netclass": "DRAM6_DQ",
         "pattern": "Net-(U7C-DQ6)"
       },
       {
-        "netclass": "Default",
+        "netclass": "DRAM6_DQ",
         "pattern": "Net-(U7C-DQ7)"
       },
       {
