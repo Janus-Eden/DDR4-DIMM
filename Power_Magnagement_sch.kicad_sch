@@ -2297,13 +2297,14 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "220ohms @100MHz"
+	(text "220ohms @100MHz\nMAX = 2A\n"
 		(exclude_from_sim no)
-		(at 69.342 33.274 0)
+		(at 61.468 33.274 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
 		(uuid "2309568a-6148-437d-9099-2e80e4291251")
 	)
@@ -2318,15 +2319,16 @@
 		)
 		(uuid "50d6b823-f8f6-4518-b4c0-448fb5afa1fb")
 	)
-	(text "220ohms @100MHz"
+	(text "220ohms @100MHz\nMAX = 2A\n"
 		(exclude_from_sim no)
-		(at 68.834 87.884 0)
+		(at 62.23 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(uuid "b53c8a0b-baa3-476f-982b-7488ede776a1")
+		(uuid "e1e93a7d-9223-436e-8b7b-c32f5b7edd1b")
 	)
 	(junction
 		(at 214.63 91.44)
@@ -5545,7 +5547,7 @@
 				)
 			)
 		)
-		(property "Value" "VDDQ_1V2"
+		(property "Value" "VDD_1V2"
 			(at 105.41 99.314 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5873,7 +5875,7 @@
 				)
 			)
 		)
-		(property "Value" "VDDQ_1V2"
+		(property "Value" "VDD_1V2"
 			(at 153.67 112.014 0)
 			(show_name no)
 			(do_not_autoplace no)

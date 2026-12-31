@@ -1563,6 +1563,18 @@
 		)
 		(uuid "fcb848b3-d363-4e7b-a69f-6f046d267053")
 	)
+	(label "Termination resistor is routed to DRAM 8"
+		(at 60.96 21.59 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 1.016)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d5ef601-de40-4eae-ba67-8c15fd4af245")
+	)
 	(global_label "ADDR_A2"
 		(shape bidirectional)
 		(at 107.95 39.37 180)
@@ -2294,7 +2306,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0237eef1-7f9d-4e16-ba87-6c64c2ae133a")
-		(property "Reference" "R95"
+		(property "Reference" "R97"
 			(at 116.84 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2356,7 +2368,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R95")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -2373,7 +2385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07c9dfdb-ed70-46bb-87c8-cc0e93abf6c9")
-		(property "Reference" "R94"
+		(property "Reference" "R96"
 			(at 116.84 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2435,7 +2447,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R94")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -2452,7 +2464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22d5d801-5f36-4d76-adaf-759d80bbc370")
-		(property "Reference" "R80"
+		(property "Reference" "R82"
 			(at 116.84 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2514,7 +2526,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R80")
+					(reference "R82")
 					(unit 1)
 				)
 			)
@@ -2531,7 +2543,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39fdf36e-3edf-40cf-a5e7-bc9e8797574d")
-		(property "Reference" "R88"
+		(property "Reference" "R90"
 			(at 116.84 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2593,7 +2605,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R88")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -2610,7 +2622,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f696414-b9d7-47b5-8627-688b06e2328d")
-		(property "Reference" "R78"
+		(property "Reference" "R80"
 			(at 116.84 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2672,7 +2684,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R78")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -2689,7 +2701,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44d67520-f365-42f0-8e03-fb3b285622e5")
-		(property "Reference" "R90"
+		(property "Reference" "R92"
 			(at 116.84 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2751,7 +2763,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R90")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -2768,7 +2780,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d62753f-5f99-4e91-946d-ee711a0f249d")
-		(property "Reference" "R87"
+		(property "Reference" "R89"
 			(at 116.84 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2830,7 +2842,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R87")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -2847,7 +2859,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55966e6b-66f2-4bfb-b899-5ddc9ff8700c")
-		(property "Reference" "R107"
+		(property "Reference" "R109"
 			(at 172.72 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2909,7 +2921,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R107")
+					(reference "R109")
 					(unit 1)
 				)
 			)
@@ -2926,7 +2938,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e54e33d-8b91-4f32-800e-8c98ffc49862")
-		(property "Reference" "R105"
+		(property "Reference" "R107"
 			(at 116.84 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2988,7 +3000,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R105")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -3005,7 +3017,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b5ba353-9894-4864-9d33-db30d29f2edc")
-		(property "Reference" "R106"
+		(property "Reference" "R108"
 			(at 172.72 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3067,7 +3079,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R106")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -3084,7 +3096,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e196331-13cd-4d6c-88b3-5bfe01d7efcf")
-		(property "Reference" "R91"
+		(property "Reference" "R93"
 			(at 116.84 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3146,7 +3158,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R91")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -3163,7 +3175,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8508c02c-0189-4491-9d8d-c9dfd9fb4e64")
-		(property "Reference" "R93"
+		(property "Reference" "R95"
 			(at 116.84 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3225,7 +3237,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R93")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -3242,7 +3254,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d1a665d-b4a8-4e38-8925-f91f21aabc90")
-		(property "Reference" "R85"
+		(property "Reference" "R87"
 			(at 116.84 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3304,7 +3316,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R85")
+					(reference "R87")
 					(unit 1)
 				)
 			)
@@ -3321,7 +3333,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92fa9207-84b3-4aa2-90b5-c525c716a6e2")
-		(property "Reference" "R99"
+		(property "Reference" "R101"
 			(at 116.84 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3383,7 +3395,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R99")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -3400,7 +3412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93ede20e-8b98-4ef8-89c7-b8589f53db81")
-		(property "Reference" "R82"
+		(property "Reference" "R84"
 			(at 116.84 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3462,7 +3474,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R82")
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -3479,7 +3491,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98b12e61-21d0-4f98-9331-548941ef3253")
-		(property "Reference" "R96"
+		(property "Reference" "R98"
 			(at 116.84 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3541,7 +3553,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R96")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -3635,7 +3647,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ef91072-3892-4ee5-a7bf-b3e72ebecb90")
-		(property "Reference" "R86"
+		(property "Reference" "R88"
 			(at 116.84 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3697,7 +3709,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R86")
+					(reference "R88")
 					(unit 1)
 				)
 			)
@@ -3791,7 +3803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3c18531-d0ad-480b-9ed1-df802287ac24")
-		(property "Reference" "R97"
+		(property "Reference" "R99"
 			(at 116.84 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3853,7 +3865,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R97")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -3870,7 +3882,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7820e4f-2712-44c2-9689-98288276ce7d")
-		(property "Reference" "R92"
+		(property "Reference" "R94"
 			(at 116.84 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3932,7 +3944,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R92")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -3949,7 +3961,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af2443c4-ea80-4b87-835d-18320f035e67")
-		(property "Reference" "R98"
+		(property "Reference" "R100"
 			(at 116.84 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4011,7 +4023,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R98")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -4028,7 +4040,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b75ff495-0994-440f-b2e5-2d9cabd5a3c9")
-		(property "Reference" "R79"
+		(property "Reference" "R81"
 			(at 116.84 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4090,7 +4102,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R79")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -4107,7 +4119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7d192d8-9ea1-44b4-9d09-0f954ce7b285")
-		(property "Reference" "R81"
+		(property "Reference" "R83"
 			(at 116.84 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4169,7 +4181,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R81")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -4186,7 +4198,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2212cbe-6914-4e83-a228-c22384b1dce9")
-		(property "Reference" "R102"
+		(property "Reference" "R104"
 			(at 116.84 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4248,7 +4260,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R102")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -4265,7 +4277,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3946bd7-2684-4372-873e-792b898f1120")
-		(property "Reference" "R89"
+		(property "Reference" "R91"
 			(at 116.84 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4327,7 +4339,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R89")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -4424,7 +4436,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4a3515f-5619-4f28-b4c5-de05507100a2")
-		(property "Reference" "R103"
+		(property "Reference" "R105"
 			(at 116.84 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4486,7 +4498,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R103")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -4503,7 +4515,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d00d0a4d-0205-48f5-996b-ec12ff4b44be")
-		(property "Reference" "R83"
+		(property "Reference" "R85"
 			(at 116.84 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4565,7 +4577,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R83")
+					(reference "R85")
 					(unit 1)
 				)
 			)
@@ -4582,7 +4594,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4a63e79-a3b0-42b1-8f83-66a7b99a3872")
-		(property "Reference" "R104"
+		(property "Reference" "R106"
 			(at 116.84 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4644,7 +4656,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R104")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -4661,7 +4673,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4d3f084-556f-4973-bb74-387a125ade77")
-		(property "Reference" "R101"
+		(property "Reference" "R103"
 			(at 116.84 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4723,7 +4735,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R101")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -4740,7 +4752,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f61733c3-9ec6-4bad-8b45-3e5d8e9c2fd8")
-		(property "Reference" "R100"
+		(property "Reference" "R102"
 			(at 116.84 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4802,7 +4814,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R100")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -4819,7 +4831,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffe6f13e-0f8e-430e-bfda-9ef4c59a73e2")
-		(property "Reference" "R84"
+		(property "Reference" "R86"
 			(at 116.84 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4881,7 +4893,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "R84")
+					(reference "R86")
 					(unit 1)
 				)
 			)

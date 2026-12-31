@@ -31,12 +31,31 @@
     (constraint clearance (min 0.1mm))
     (condition "A.Type == 'Pad' && A.memberOfFootprint('U9')"))
 
+(rule "DRAM BGA pad clearance"
+    (constraint clearance (min 0mm))
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('U10')"))
 
-(rule "Termination resistor pad clearance"
+(rule "DRAM BGA pad clearance"
     (constraint clearance (min 0.1mm))
-    (condition "A.Type == 'Pad' && A.memberOfFootprint('R*')"))
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('U11')"))
 
 
+
+
+(rule "Resistor pad clearance"
+    (constraint clearance (min 0mm))
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('R*')")
+)
+
+(rule "Capacitor pad clearance"
+    (constraint clearance (min 0mm))
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('C*')")
+)
+
+(rule "Diode pad clearance"
+    (constraint clearance (min 0mm))
+    (condition "A.Type == 'Pad' && A.memberOfFootprint('D*')")
+)
 (rule "Edgeconnector pad clearance"
     (constraint clearance (min 0.1mm))
     (condition "A.Type == 'Pad' && A.memberOfFootprint('U1')"))

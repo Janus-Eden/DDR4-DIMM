@@ -519,6 +519,213 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mixed_signal:RES_1005"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RES_1005_1_0"
+				(polyline
+					(pts
+						(xy -3.048 -2.54) (xy -2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -3.556) (xy -2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -3.556) (xy -1.27 -1.524)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -3.556) (xy -1.27 -1.524)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -3.556) (xy 0.254 -1.524)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -1.524) (xy 1.016 -3.556)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -1.524) (xy 1.016 -3.556)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 -1.524) (xy 2.032 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.032 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "S-34TS04A0B-A8T5U5_1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1015,10 +1222,34 @@
 		(uuid "9f0b8942-5624-46ed-838c-9d4d506fa3ce")
 	)
 	(junction
+		(at 224.79 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0da00f14-1196-49e1-990c-a8d8ac80398e")
+	)
+	(junction
+		(at 224.79 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "251c48c1-5fcb-4a1f-8881-3da5ca556d5e")
+	)
+	(junction
+		(at 234.95 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42032873-9679-406f-8bd8-cd2dbc9cd127")
+	)
+	(junction
 		(at 116.84 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6718c0bb-69a2-48dc-8f45-699e9b232b31")
+	)
+	(junction
+		(at 234.95 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c454ea0-0a0a-4fe7-97d3-d72d66975a61")
 	)
 	(junction
 		(at 105.41 87.63)
@@ -1048,7 +1279,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 73.66) (xy 209.55 80.01)
+			(xy 238.76 73.66) (xy 238.76 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1058,13 +1289,53 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 80.01) (xy 209.55 80.01)
+			(xy 234.95 91.44) (xy 234.95 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "263c6fa5-6b1e-4533-bb7d-5b17f6366827")
+	)
+	(wire
+		(pts
+			(xy 224.79 80.01) (xy 234.95 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ba44a12-6d7b-4b9c-89cb-f1e563ed5551")
+	)
+	(wire
+		(pts
+			(xy 234.95 81.28) (xy 234.95 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3280fb8c-9ca8-4699-83f2-098254cca979")
+	)
+	(wire
+		(pts
+			(xy 203.2 80.01) (xy 224.79 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "36dd0b72-8be8-4d60-bb0f-c03da4f2d7af")
+	)
+	(wire
+		(pts
+			(xy 203.2 92.71) (xy 224.79 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fe6096a-f776-4da0-baaa-a5b97e375471")
 	)
 	(wire
 		(pts
@@ -1108,13 +1379,43 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 92.71) (xy 203.2 92.71)
+			(xy 224.79 92.71) (xy 238.76 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9bf7811e-c398-472b-a1cd-898cbbe2246d")
+		(uuid "54c586bd-4991-4f37-8b7f-e2e77dbbf5f4")
+	)
+	(wire
+		(pts
+			(xy 224.79 91.44) (xy 224.79 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f740828-39f4-47ac-af57-cf5dcc666ec5")
+	)
+	(wire
+		(pts
+			(xy 224.79 80.01) (xy 224.79 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82b5b94e-ab0b-4567-baf8-237e63772c91")
+	)
+	(wire
+		(pts
+			(xy 203.2 99.06) (xy 234.95 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4c7d91c-85a2-4a2c-992a-e0ec10eb28b3")
 	)
 	(wire
 		(pts
@@ -1125,6 +1426,16 @@
 			(type default)
 		)
 		(uuid "a6e1b797-8c82-4019-b6cf-cce073405cda")
+	)
+	(wire
+		(pts
+			(xy 234.95 99.06) (xy 238.76 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af4ff649-03a1-44c1-ae92-867b80d56b9c")
 	)
 	(wire
 		(pts
@@ -1145,6 +1456,16 @@
 			(type default)
 		)
 		(uuid "bbbcc716-8826-4efe-bb6a-143564917776")
+	)
+	(wire
+		(pts
+			(xy 234.95 80.01) (xy 238.76 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc6f4eb0-69df-4b9e-bc13-d71cb9fad80e")
 	)
 	(wire
 		(pts
@@ -1185,16 +1506,6 @@
 			(type default)
 		)
 		(uuid "e9d76ee4-a63d-441f-a125-8f857d2a99cf")
-	)
-	(wire
-		(pts
-			(xy 204.47 99.06) (xy 203.2 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed568699-3262-4450-a332-8ab10217cc16")
 	)
 	(wire
 		(pts
@@ -1242,7 +1553,7 @@
 	)
 	(global_label "SPD_SCL"
 		(shape bidirectional)
-		(at 204.47 92.71 0)
+		(at 238.76 92.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1252,7 +1563,7 @@
 		)
 		(uuid "5a76458f-4351-40a1-8936-3265324d7557")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.7912 92.71 0)
+			(at 251.0812 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1290,7 +1601,7 @@
 	)
 	(global_label "SPD_SDA"
 		(shape bidirectional)
-		(at 204.47 99.06 0)
+		(at 238.76 99.06 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1300,7 +1611,7 @@
 		)
 		(uuid "b938c2ca-8c80-4ec9-8d15-75619f231aab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.8517 99.06 0)
+			(at 251.1417 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1437,6 +1748,87 @@
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/cb7293af-232b-4c7f-85bc-3b7b1ae107bd"
 					(reference "L19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mixed_signal:RES_1005")
+		(at 232.41 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "393f2f54-8f6a-4080-8ebe-a7509d2ada37")
+		(property "Reference" "R79"
+			(at 237.49 86.6139 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7K"
+			(at 232.41 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DDR4_DRAM_DIMM:R_0201_0603"
+			(at 232.41 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19762fb2-f552-407f-9f8b-747e46481628")
+		)
+		(pin "2"
+			(uuid "e9914e71-8dc5-4eed-99c6-315f2e90c89e")
+		)
+		(instances
+			(project "DDR4_DIMM"
+				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/cb7293af-232b-4c7f-85bc-3b7b1ae107bd"
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -1595,6 +1987,87 @@
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/cb7293af-232b-4c7f-85bc-3b7b1ae107bd"
 					(reference "C92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mixed_signal:RES_1005")
+		(at 222.25 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "824e5d0d-b6d5-4bf6-99aa-801b81552462")
+		(property "Reference" "R78"
+			(at 227.33 86.6139 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7K"
+			(at 222.25 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DDR4_DRAM_DIMM:R_0201_0603"
+			(at 222.25 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 222.25 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3dc3bee0-31ff-401a-be32-314d6cb65a99")
+		)
+		(pin "2"
+			(uuid "a4b1c135-b4bc-404e-9346-d39e9cd24ee2")
+		)
+		(instances
+			(project "DDR4_DIMM"
+				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/cb7293af-232b-4c7f-85bc-3b7b1ae107bd"
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -2090,7 +2563,7 @@
 	)
 	(symbol
 		(lib_id "power:+2V5")
-		(at 209.55 73.66 0)
+		(at 238.76 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2100,7 +2573,7 @@
 		(dnp no)
 		(uuid "ed84d7e1-bfba-44ff-88e5-66d4fa590d7b")
 		(property "Reference" "#PWR0183"
-			(at 209.55 77.47 0)
+			(at 238.76 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2111,7 +2584,7 @@
 			)
 		)
 		(property "Value" "VDDSPD_2V5"
-			(at 209.55 70.104 0)
+			(at 238.76 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2121,7 +2594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 73.66 0)
+			(at 238.76 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2132,7 +2605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 73.66 0)
+			(at 238.76 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2143,7 +2616,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 209.55 73.66 0)
+			(at 238.76 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
