@@ -146,7 +146,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.1,
+        "min_clearance": 0.2292,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
@@ -159,7 +159,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
-        "min_track_width": 0.1,
+        "min_track_width": 0.0848,
         "min_via_annular_width": 0.05,
         "min_via_diameter": 0.3,
         "solder_mask_to_copper_clearance": 0.0,
@@ -551,7 +551,7 @@
         "pcb_color": "rgb(0, 255, 245)",
         "priority": 11,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1029,
+        "track_width": 0.0848,
         "tuning_profile": "DQS",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -566,7 +566,7 @@
         "pcb_color": "rgb(250, 255, 0)",
         "priority": 10,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1029,
+        "track_width": 0.0848,
         "tuning_profile": "DQS",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -579,7 +579,7 @@
         "pcb_color": "rgb(53, 255, 0)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1072,
         "tuning_profile": "DQ",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -592,7 +592,7 @@
         "pcb_color": "rgb(53, 255, 0)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1072,
         "tuning_profile": "DQ",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -605,7 +605,7 @@
         "pcb_color": "rgb(53, 255, 0)",
         "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1072,
         "tuning_profile": "DQ",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -618,7 +618,7 @@
         "pcb_color": "rgb(53, 255, 0)",
         "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1072,
         "tuning_profile": "DQ",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -631,7 +631,7 @@
         "pcb_color": "rgb(53, 255, 0)",
         "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1072,
         "tuning_profile": "DQ",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -644,7 +644,7 @@
         "pcb_color": "rgb(53, 255, 0)",
         "priority": 7,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1072,
         "tuning_profile": "DQ",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -657,7 +657,7 @@
         "pcb_color": "rgb(53, 255, 0)",
         "priority": 8,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1072,
         "tuning_profile": "DQ",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -670,7 +670,7 @@
         "pcb_color": "rgb(53, 255, 0)",
         "priority": 9,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1072,
         "tuning_profile": "DQ",
         "via_diameter": 0.3,
         "via_drill": 0.2
@@ -1637,7 +1637,7 @@
         "uuid": "2162f80d-5bbc-406a-8824-9611d78b7103"
       }
     ],
-    "used_designators": "",
+    "used_designators": "L1-12,D1,#PWR1-157,C1-79,U1-11,CR1,R1-109",
     "variants": []
   },
   "sheets": [
@@ -1692,7 +1692,7 @@
             "delay": 5294000,
             "diff_pair_gap": 0,
             "signal_layer": "B.Cu",
-            "top_reference_layer": "In4.Cu",
+            "top_reference_layer": "In6.Cu",
             "width": 107200
           }
         ],
@@ -1706,12 +1706,12 @@
         "enable_time_domain_tuning": true,
         "layer_entries": [
           {
-            "bottom_reference_layer": "In4.Cu",
+            "bottom_reference_layer": "In6.Cu",
             "delay": 6908300,
-            "diff_pair_gap": 278100,
-            "signal_layer": "In3.Cu",
-            "top_reference_layer": "In2.Cu",
-            "width": 102900
+            "diff_pair_gap": 296200,
+            "signal_layer": "In5.Cu",
+            "top_reference_layer": "In4.Cu",
+            "width": 84800
           }
         ],
         "profile_name": "DQS",

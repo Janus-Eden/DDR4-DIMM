@@ -3570,7 +3570,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b9e7c81-64cb-4e92-ad0a-894a35a21ddd")
-		(property "Reference" "#PWR0184"
+		(property "Reference" "#PWR0156"
 			(at 132.08 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3630,7 +3630,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "#PWR0184")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -3726,7 +3726,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a309708e-38e5-4866-b001-aa87dc542076")
-		(property "Reference" "#PWR0185"
+		(property "Reference" "#PWR0157"
 			(at 194.31 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -3786,7 +3786,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "#PWR0185")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -4357,7 +4357,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3d7321f-9b65-40c4-8923-a8975a2fec11")
-		(property "Reference" "C93"
+		(property "Reference" "C79"
 			(at 187.96 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4419,7 +4419,7 @@
 		(instances
 			(project "DDR4_DIMM"
 				(path "/2162f80d-5bbc-406a-8824-9611d78b7103/195b25d0-cc9e-46c9-9393-fd4e3035066f"
-					(reference "C93")
+					(reference "C79")
 					(unit 1)
 				)
 			)

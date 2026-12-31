@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 2,
+    "active_layer": 6,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [
@@ -31,7 +31,6 @@
       "DQ40",
       "Net-(U7C-DQ0)",
       "VDRAM8_1V2",
-      "VDRAM5_1V2",
       "unconnected-(U6B-TDQS_c-PadA3)",
       "unconnected-(U6C-DM_n,DBI_n-PadA7)",
       "VDD_2V5",
@@ -85,7 +84,6 @@
       "DQ3",
       "Net-(U2C-DQ3)",
       "Net-(U7A-ZQ)",
-      "VDRAM2_1V2",
       "VDD_1V2",
       "unconnected-(U8B-TDQS_c-PadA3)",
       "unconnected-(U8C-DM_n,DBI_n-PadA7)",
@@ -105,7 +103,6 @@
       "unconnected-(U8B-NC-PadG8)",
       "unconnected-(U8B-TEN-PadG9)",
       "unconnected-(U8B-NC-PadN7)",
-      "VDRAM6_1V2",
       "VDDQ4_1V2",
       "DQ53",
       "DQ46",
@@ -130,9 +127,7 @@
       "unconnected-(U9B-TEN-PadG9)",
       "unconnected-(U9B-NC-PadN7)",
       "DQ62",
-      "VDRAM3_1V2",
       "DQ63",
-      "VDRAM4_1V2",
       "unconnected-(U5B-TDQS_c-PadA3)",
       "unconnected-(U5C-DM_n,DBI_n-PadA7)",
       "DQS3_N",
@@ -382,7 +377,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_fffffbef",
+    "visible_layers": "ffffffff_ffffffff_ffffffff_fffffeaf",
     "zone_display_mode": 0
   },
   "git": {
@@ -397,6 +392,8 @@
   },
   "net_inspector_panel": {
     "col_hidden": [
+      false,
+      false,
       false,
       false,
       false,
@@ -426,7 +423,9 @@
       10,
       11,
       12,
-      13
+      13,
+      14,
+      15
     ],
     "col_widths": [
       179,
