@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 5,
+    "active_layer": 6,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [
@@ -101,7 +101,6 @@
       "unconnected-(U8B-NC-PadG8)",
       "unconnected-(U8B-TEN-PadG9)",
       "unconnected-(U8B-NC-PadN7)",
-      "VDRAM1_1V2",
       "Net-(C79-Pad2)",
       "DQ53",
       "DQ46",
@@ -317,10 +316,7 @@
       "unconnected-(U2B-NC-PadG8)",
       "unconnected-(U2B-TEN-PadG9)",
       "unconnected-(U2B-NC-PadN7)",
-      "VDRAM8_1V2",
-      "VDRAM7_1V2",
       "Net-(U7C-DQ5)",
-      "Net-(C93-Pad2)",
       "unconnected-(U7B-TDQS_c-PadA3)",
       "unconnected-(U7C-DM_n,DBI_n-PadA7)",
       "VDDQ6_1V2",

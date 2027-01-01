@@ -3737,7 +3737,7 @@
 				)
 			)
 		)
-		(property "Value" "VDRAM1_1V2"
+		(property "Value" "VDRAM_1V2"
 			(at 194.31 25.654 0)
 			(show_name no)
 			(do_not_autoplace no)
