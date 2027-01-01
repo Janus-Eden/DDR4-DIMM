@@ -542,7 +542,7 @@
         "via_drill": 0.2
       },
       {
-        "clearance": 0.5145,
+        "clearance": 0.2544,
         "diff_pair_gap": 0.2781,
         "diff_pair_width": 0.1029,
         "microvia_diameter": 0.3,
@@ -557,7 +557,7 @@
         "via_drill": 0.2
       },
       {
-        "clearance": 0.5145,
+        "clearance": 0.2544,
         "diff_pair_gap": 0.2781,
         "diff_pair_width": 0.1029,
         "microvia_diameter": 0.3,
